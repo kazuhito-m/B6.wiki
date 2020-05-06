@@ -35,3 +35,25 @@ Links
   - https://developer.mozilla.org/ja/docs/Web/API/FileReader/readAsDataURL
 - input type="file"
   - https://developer.mozilla.org/ja/docs/Web/HTML/Element/Input/file
+
+## npm
+
+- npmコマンドで依存性一覧
+  - `npm list`
+  - https://stackoverflow.com/questions/25997519/how-to-view-the-dependency-tree-of-a-given-npm-module
+
+## Nuxt.js + TypeScript
+
+### プロジェクト作成
+
+- Nuxt.js × TypeScript セットアップ
+  - https://qiita.com/miiiii/items/7d79f4f02303e8e486e3
+  - 最近状況が変わったみたいで、yarnでcreateした直後に変更せんでも上記記事の状態になっていた
+- 本家NuxtTypeScriptのサイト
+  - https://typescript.nuxtjs.org/ja/guide/setup.html
+  - 上記のサイトの原資はここみたい
+
+### decorator
+
+- はじめてのvue-property-decorator (nuxtにも対応）
+  - https://qiita.com/simochee/items/e5b77af4aa36bd0f32e5
