@@ -13,6 +13,11 @@ Links
 - Canvasイベント操作まとめ
   - https://qiita.com/nekoneko-wanwan/items/9af7fb34d0fb7f9fc870
 
+### 角丸の長方形を描く
+
+- HTML5 Canvasで角丸四角を描いて、グラーデーションで塗り潰してみた
+  - http://blog.chatlune.jp/2018/02/06/canvas-rounded-rectangle/
+
 ## クライアント側でファイルを扱う系
 
 - JavaScript で File API を使用してファイルを読み取る
