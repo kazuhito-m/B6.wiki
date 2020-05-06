@@ -21,5 +21,5 @@ Links
   - https://lab.syncer.jp/Web/API_Interface/Reference/IDL/FileReader/readAsText/
 - FileReader.readAsDataURL()
   - https://developer.mozilla.org/ja/docs/Web/API/FileReader/readAsDataURL
-- <input type="file">
+- input type="file"
   - https://developer.mozilla.org/ja/docs/Web/HTML/Element/Input/file
