@@ -1,6 +1,3 @@
-Links
-===
-
 ## HTML5 Canvasまわり
 
 ### 文字列からWidth/Heightを取得
