@@ -18,6 +18,13 @@ Links
 - HTML5 Canvasで角丸四角を描いて、グラーデーションで塗り潰してみた
   - http://blog.chatlune.jp/2018/02/06/canvas-rounded-rectangle/
 
+### ズーミング(拡大縮小)
+
+どうも「再描画」によってしかできない模様
+
+- [HTML5] Canvasで描画するテキストの高さと横幅を取得して、上下左右中央に表示する
+  - https://www.yoheim.net/blog.php?q=20130603
+
 ## クライアント側でファイルを扱う系
 
 - JavaScript で File API を使用してファイルを読み取る
